@@ -89,7 +89,7 @@ git --version
 #### Paso 1: Clonar el Repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/powermas-beneficiarios.git
+git clone https://github.com/FlayexClay/PowerMasAplicacionRetoFS.git
 cd powermas-beneficiarios
 ```
 
