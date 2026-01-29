@@ -1,0 +1,6 @@
+@PowerMas.Beneficiarios.API_HostAddress = http://localhost:5064
+
+GET {{PowerMas.Beneficiarios.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
